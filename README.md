@@ -1,1 +1,0 @@
-# smart-home-control-system1
